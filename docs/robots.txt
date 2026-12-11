@@ -1,0 +1,5 @@
+# WanMint 45s prompt templates — GitHub Pages
+User-agent: *
+Allow: /
+
+Sitemap: https://ycsr1349.github.io/happywan-45s-prompt-templates/sitemap.xml

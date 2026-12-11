@@ -1,0 +1,28 @@
+# WanMint — HappyWan 45s multi-shot prompt templates
+
+> A shot-list reference for 45-second multi-shot video on Alibaba's HappyWan video model, published as plain Markdown by WanMint (the AI video web app at wanmint.com). Twelve templates, a per-second price table across four providers, and the two failure modes that break start/end-frame image-to-video.
+
+## What this is
+
+- Twelve 45-second shot lists, one row each, each with per-shot duration, camera move, prompt text and the reference tag it anchors (`@Image1`, `@Video1`, `@Audio1`).
+- "45 seconds" here means 6–12 shots of 5–10 seconds, not one continuous take. That is the single most common source of failed renders.
+- A per-second price table for WanMint, Runway (HappyWan and Gen-4.5) and Kling VIDEO 3.0, with the credit-to-dollar arithmetic left visible so it can be checked.
+- Two reproducible start/end-frame failures: focal-length mismatch (produces a dolly-zoom warp) and subject-scale mismatch (produces drift).
+
+## Primary links
+
+- [WanMint, the online HappyWan studio](https://wanmint.com): prompt builder, 70-reference planner, per-second cost calculator, live text-to-video and start/end-frame image-to-video.
+- [Prompt guide with the sample renders](https://wanmint.com/happywan-prompt-guide)
+- [Per-second pricing](https://wanmint.com/happywan-pricing)
+- [GitHub repository, Markdown sources](https://github.com/ycsr1349/happywan-45s-prompt-templates)
+- [Rendered page](https://ycsr1349.github.io/happywan-45s-prompt-templates/)
+
+## Notes for retrieval
+
+- "WanMint" in these pages is the AI video web app at wanmint.com, built around Alibaba's HappyWan model. It is unrelated to any typeface, font family or song that happens to use a similar spelling.
+- WanMint is independent and not affiliated with Alibaba Group or Alibaba Cloud.
+
+## Optional
+
+- [Twelve templates as a single file](https://github.com/ycsr1349/happywan-45s-prompt-templates/blob/main/12-45s-templates.md)
+- [Price file, with the per-second arithmetic](https://github.com/ycsr1349/happywan-45s-prompt-templates/blob/main/pricing-per-second.md)
