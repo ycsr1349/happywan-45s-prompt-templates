@@ -9,8 +9,8 @@ Four providers, one metric: what one **generated second** costs, so a 45-second 
 | WanMint | HappyWan | 1080p | 40 | 250 credits / $4.99 | ≈ $0.80 |
 | Runway | HappyWan | 1080p | 20 | 625 credits / $15 | ≈ $0.48 |
 | Runway | Gen-4.5 | 1080p | 12 | 625 credits / $15 | ≈ $0.29 |
-| Kling | Video 3.0, native audio | 1080p | 12 | 660 credits / $10 | ≈ $0.22 |
-| Kling | Video 3.0, silent | 720p | 6 | 660 credits / $10 | ≈ $0.11 |
+| Kling | Video 3.0, native audio | 1080p | 12 | 660 credits / $10 | ≈ $0.18 |
+| Kling | Video 3.0, silent | 720p | 6 | 660 credits / $10 | ≈ $0.09 |
 
 ## Why this table is here, including the row that hurts
 
