@@ -7,6 +7,7 @@ Long clips fail for three reasons, none of them "the model is bad": the shot lis
 - **Online generator + prompt builder:** <https://wanmint.com>
 - **Full walkthrough with the sample renders:** <https://wanmint.com/happywan-prompt-guide>
 - **All twelve templates, one row each:** [`12-45s-templates.md`](12-45s-templates.md)
+- **Read it as a web page, no GitHub account needed:** <https://ycsr1349.github.io/happywan-45s-prompt-templates/> — the same method, price table and failure notes, rendered for people who will never open a repo.
 
 ---
 
