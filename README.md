@@ -125,6 +125,8 @@ Sources: WanMint pricing page and its credit pack; Runway pricing page (HappyWan
 
 That is the number nobody puts in the prompt guide, and it is the number that decides whether a client project is profitable.
 
+The same table, as a standalone file you can link to or quote: [`pricing-per-second.md`](pricing-per-second.md). It is dated rather than timeless, because every one of those rates moves.
+
 ---
 
 ## How to use this repo
