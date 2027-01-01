@@ -9,6 +9,13 @@ Long clips fail for three reasons, none of them "the model is bad": the shot lis
 - **All twelve templates, one row each:** [`12-45s-templates.md`](12-45s-templates.md)
 - **Read it as a web page, no GitHub account needed:** <https://ycsr1349.github.io/happywan-45s-prompt-templates/> — the same method, price table and failure notes, rendered for people who will never open a repo.
 
+**Before you copy a shot list, read the page that matches your problem:**
+
+- Try it free first, 50 credits and no card: <https://wanmint.com/happywan-free>
+- Render stuck, slow or failed, and what actually fixes it: <https://wanmint.com/happywan-not-working>
+- Higgsfield vs WanMint, access route and per-second cost: <https://wanmint.com/happywan-higgsfield>
+- Coming from VidoGrid and want 45s multi-shot instead: <https://wanmint.com/vidogrid-ai-alternative>
+
 ---
 
 ## What "45 seconds" actually means
